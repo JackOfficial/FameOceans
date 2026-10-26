@@ -10,10 +10,10 @@
     
     <meta property="og:title" content="FameOceans | Strategic Workforce & Smart Capital">
     <meta property="og:description" content="Bridging markets with compliant mobility and high-yield investment corridors.">
-    <meta property="og:image" content="{{ asset('images/og-preview.png') }}">
+    <meta property="og:image" content="{{ asset('images/fameoceans-fav-icon.png') }}">
     <meta property="og:type" content="website">
 
-    <link href="{{ asset('images/FameOceans Logo.png') }}" rel="icon">
+    <link href="{{ asset('images/fameoceans-fav-icon.png') }}" rel="icon">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

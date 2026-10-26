@@ -5,11 +5,11 @@
         <meta charset="utf-8">
         <title>FameOceans</title>
         <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta content="" name="keywords">
-        <meta content="" name="description">
+        <meta name="description" content="FameOceans connects global talent with strategic investment opportunities. Specialized in workforce mobility between Africa, the Gulf, and Europe.">
+        <meta name="keywords" content="Global Mobility, Investment Advisory, Workforce Solutions, Africa Gulf Europe Business">
 
         <!-- Favicon -->
-<link href="{{ asset('images/FameOceans Logo.png') }}" rel="icon">
+<link href="{{ asset('images/fameoceans-fav-icon.png') }}" rel="icon">
 
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
