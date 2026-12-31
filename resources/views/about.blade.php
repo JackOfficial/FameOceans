@@ -122,7 +122,7 @@
         [
             'name' => 'Emmanuel NIYIRAGIRA',
             'role' => 'Co-Founder & Director of Operations',
-            'bio' => 'One of the Co-Founders of FameOceans Corporation, Emmanuel leads operations, international partnerships, and strategic growth across our global operations.',
+            'bio' => 'One of the Co-Founders of FameOceans, Emmanuel leads operations, international partnerships, and strategic growth across our global operations.',
             'image' => asset('images/team/emmanuel-niyiragira.png'),
             'color' => 'info'
         ],
@@ -147,7 +147,7 @@
                 Leadership That Drives Global Growth
             </p>
             <p class="lead mx-auto text-light-50 mt-3" style="max-width: 750px; font-size: 1.1rem; color: rgba(227,233,255,0.8);">
-                FameOceans Corporation is led by a multi-disciplinary team driving operational excellence, international partnerships, legal compliance, and sustainable growth across Africa, Europe, and the Middle East.
+                FameOceans is led by a multi-disciplinary team driving operational excellence, international partnerships, legal compliance, and sustainable growth across Africa, Europe, and the Middle East.
             </p>
         </div>
 

@@ -879,7 +879,7 @@
 
     <!-- Subtitle / Value Proposition -->
     <p class="mx-auto mb-4" style="color: rgba(227, 233, 255, 0.85); max-width: 650px; font-size: 1.15rem; line-height: 1.8;">
-        Partner with <strong class="text-white">FameOceans Corporation</strong> to navigate cross-border investments, compliant workforce mobility, digital transformation, and international partnerships across Africa, Europe, and the Middle East.
+        Partner with <strong class="text-white">FameOceans</strong> to navigate cross-border investments, compliant workforce mobility, digital transformation, and international partnerships across Africa, Europe, and the Middle East.
     </p>
 
     <!-- Action Buttons -->
