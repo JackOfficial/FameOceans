@@ -10,7 +10,7 @@
                 Who We Are <br> & Why We Exist
             </h1>
             <p class="lead mx-auto text-light-50" style="max-width: 850px; font-size: 1.25rem; color: rgba(227,233,255,0.85);">
-                <strong class="text-white">FameOceans Corporation</strong> is a Global Mobility & Investment Advisory company supporting organizations, individuals, and institutions across international markets. Our international presence supports legal and compliant cross-border mobility, strategic advisory, education pathways, cultural exchange, market development, exhibitions, and international business partnerships across Africa, Europe, and the Gulf.
+                <strong class="text-white">FameOceans</strong> is a Global Mobility & Investment Advisory company supporting organizations, individuals, and institutions across international markets. Our international presence supports legal and compliant cross-border mobility, strategic advisory, education pathways, cultural exchange, market development, exhibitions, and international business partnerships across Africa, Europe, and the Gulf.
             </p>
         </div>
     </div>
